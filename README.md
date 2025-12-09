@@ -63,4 +63,4 @@ No cookies, tokens, or server‑validated sessions were required.
 Place the exploit script in the same directory and run:
 
 ```bash
-node exploit.js
+node index.js
